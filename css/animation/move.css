@@ -1,0 +1,85 @@
+.container{
+    height: 1200px;
+    width: 1200px;
+    position: absolute;
+}
+
+#circle {
+    width: 100px;
+    height: 100px;
+    background-color: rgb(252, 254, 255);
+    border-radius: 50%;
+    
+}
+
+.c1{
+    position: relative;
+    top: 0px;
+    left: 0px;
+    animation-name: circle;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+
+
+}
+
+.c2{
+    position: relative;
+    top: 10px;
+    left: 0px;
+    animation-name: circle2;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+
+}
+
+.c3{
+    position: relative;
+    top: 20px;
+    left: 0px;
+    animation-name: circle1;
+    animation-duration: 5s;
+    
+    animation-iteration-count: infinite;
+}
+
+@keyframes circle {
+   0%{ background-color: #ff75c3; top: 0px; left: 0px;}
+   30%{ background-color: #ffa647; top: 100px; left: 100px;} 
+   45%{ background-color: #ffe83f; top: 100px; left: 200px;}
+   65%{ background-color:#9fff5b; top: 300px; left: 200px;}
+   85%{ background-color: #70e2ff; top: 200px; left: 300px;}
+   100%{ background-color:#cd93ff; top: 300px; left: 300px;}
+}
+
+@keyframes circle2 {
+   0%{ background-color:#cd93ff; top: 0px; left: 0px;}
+   30%{ background-color: #70e2ff; top: 100px; left: 100px;} 
+   45%{ background-color:#9fff5b;  top: 100px; left: 200px;}
+   65%{ background-color: #ffe83f; top: 100px; left: 200px;}
+   85%{ background-color:#9fff5b; top: 200px; left: 300px;}
+   100%{ background-color: #ff75c3; top: 300px; left: 300px;}
+}
+
+@keyframes circle1 {
+   0%{ background-color: #ff75c3; top: 0px; left: 0px;}
+   30%{ background-color: #ffa647; top: 100px; left: 100px;} 
+   45%{ background-color: #ffe83f; top: -200px; left: 200px;}
+   65%{ background-color:#9fff5b; top: 200px; left: 200px;}
+   85%{ background-color: #70e2ff; top: 200px; left: 300px;}
+   100%{ background-color:#cd93ff; top: 300px; left: 300px;}
+}
+
+/*@keyframes move {
+    0%{ transform: translate(0px, 0px);}
+    10%{ transform: translate(100px, 0px);}
+    20%{ transform: translate(100px, 100px);}
+    30%{ transform: translate(0px, 100px);}
+    40%{ transform: translate(0px, 200px);}
+    50%{ transform: translate(100px, 200px);}
+    60%{ transform: translate(100px, 300px);}
+    70%{ transform: translate(0px, 300px);}
+    80%{ transform: translate(0px, 400px);}
+    90%{ transform: translate(100px, 400px);}
+    100%{ transform: translate(100px, 500px);}
+}*/
